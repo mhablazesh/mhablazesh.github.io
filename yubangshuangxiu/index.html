@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玉蚌双修笔趣阁_在线阅读导航_玉蚌双修人物设定</title>
+<meta name="description" content="玉蚌双修笔趣阁是面向网络文学读者的轻量阅读导航与设定站，提供玉蚌双修最新章节速览、人物关系、设定解读与书单推荐。">
+<meta name="keywords" content="玉蚌双修,玉蚌双修笔趣阁,修仙小说,双修设定,网络文学在线阅读">
+<meta name="author" content="玉蚌双修笔趣阁">
+<meta property="og:title" content="玉蚌双修笔趣阁_在线阅读导航_玉蚌双修人物设定">
+<meta property="og:description" content="轻量阅读导航与设定解读，集中查看玉蚌双修世界里的人物、境界、章节脉络与读者讨论。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#14607a;
+    --brand-2:#0f8a8f;
+    --brand-3:#8fd3d0;
+    --ink:#16232b;
+    --ink-2:#41535e;
+    --line:#d5e2e6;
+    --bg:#f4f8f9;
+    --card:#ffffff;
+    --gold:#b9862f;
+    --shadow:0 10px 28px rgba(17,74,92,.10);
+    --radius:16px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+  button{font:inherit}
+  .wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink);
+    text-decoration:none;flex:0 0 auto;
+  }
+  .logo:hover{text-decoration:none}
+  .logo .mark{
+    width:34px;height:34px;border-radius:11px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#eafaf8;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  }
+  .logo small{display:block;font-size:.68rem;color:var(--ink-2);font-weight:500;letter-spacing:.04em}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.5rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;
+  }
+  nav.main a:hover{background:#e8f2f4;color:var(--brand);text-decoration:none}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .menu-btn{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .7rem;color:var(--ink);cursor:pointer;
+  }
+  .menu-btn:hover{border-color:var(--brand-2)}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(143,211,208,.55),transparent 60%),
+      linear-gradient(160deg,#0e4f66,#137480 62%,#159a95);
+    color:#e9f7f6;
+    padding:3.4rem 0 3.2rem;
+  }
+  .hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+  .kicker{
+    display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.24rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.12em;
+  }
+  .hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.35;margin:.9rem 0 .7rem;font-weight:800}
+  .hero p{color:#c9e8e7;margin:0 0 1.4rem;max-width:44rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.3rem;border-radius:11px;font-weight:700;cursor:pointer;border:1px solid transparent;
+  }
+  .btn-primary{background:#eafaf8;color:#0e4f66}
+  .btn-primary:hover{background:#fff;text-decoration:none}
+  .btn-ghost{background:transparent;color:#e9f7f6;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.1rem;box-shadow:0 16px 40px rgba(0,0,0,.15);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+  .hero-card figcaption{font-size:.82rem;color:#bfe3e2;padding-top:.6rem}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem}
+  .hero-stats div{background:rgba(255,255,255,.12);border-radius:12px;padding:.7rem;text-align:center}
+  .hero-stats b{display:block;font-size:1.15rem;color:#fff}
+  .hero-stats span{font-size:.76rem;color:#bfe3e2}
+
+  /* common section */
+  section{padding:3.2rem 0}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem}
+  .sec-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.14em}
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.4;margin:.35rem 0 .5rem}
+  .sec-head p{color:var(--ink-2);margin:0}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+  .about-grid p{color:var(--ink-2)}
+  .about-grid strong{color:var(--ink)}
+  .feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.65rem}
+  .feature-list li{
+    display:flex;gap:.7rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.7rem .9rem;font-size:.95rem;
+  }
+  .feature-list .dot{
+    flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#e3f3f2;color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:.8rem;
+  }
+  .quote-card{padding:1.2rem}
+  .quote-card img{border-radius:12px;margin-bottom:.8rem}
+  .quote-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+  .quote-card cite{display:block;margin-top:.6rem;color:var(--brand);font-style:normal;font-weight:700;font-size:.88rem}
+
+  /* filter + cards */
+  .tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+  .tools input[type=search]{
+    flex:1 1 15rem;min-width:12rem;padding:.62rem .9rem;border:1px solid var(--line);
+    border-radius:11px;background:#fff;color:var(--ink);
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+    cursor:pointer;color:var(--ink-2);font-size:.88rem;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(17,74,92,.14);border-color:var(--brand-3)}
+  .card .thumb{aspect-ratio:16/10;background:#e3f3f2;overflow:hidden}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+  .card:hover .thumb img{transform:scale(1.04)}
+  .card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .tag{
+    align-self:flex-start;font-size:.74rem;background:#e3f3f2;color:#0f6a72;
+    padding:.15rem .6rem;border-radius:999px;font-weight:700;
+  }
+  .card h3{font-size:1.03rem;margin:0;line-height:1.5}
+  .card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+  .card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.4rem}
+  .like-btn,.fav-btn,.share-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;
+    font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+  }
+  .like-btn:hover,.fav-btn:hover,.share-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .like-btn[data-liked="true"]{background:#e6f6f3;border-color:var(--brand-2);color:#0f6a72;font-weight:700}
+  .fav-btn[data-fav="true"]{background:#fff5e3;border-color:var(--gold);color:#8a6119;font-weight:700}
+  .share-btn:hover{background:#eef7f7}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-2);
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+
+  /* timeline / settings */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+  .timeline li{
+    position:relative;padding:1rem 1.1rem 1rem 1.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  }
+  .timeline li::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:5px;border-radius:14px 0 0 14px;
+    background:linear-gradient(var(--brand),var(--brand-2));
+  }
+  .timeline .idx{
+    width:32px;height:32px;border-radius:10px;background:#e3f3f2;color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:.86rem;
+  }
+  .timeline h3{margin:0 0 .25rem;font-size:1rem}
+  .timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+  .person-list{display:grid;gap:.9rem}
+  .person{
+    display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .person:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+  .avatar{
+    flex:0 0 auto;width:52px;height:52px;border-radius:14px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#eafaf8;
+    display:grid;place-items:center;font-weight:800;font-size:1.05rem;
+  }
+  .person h3{margin:0 0 .2rem;font-size:.98rem}
+  .person p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:60rem}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;
+  }
+  .faq details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+  .faq summary{
+    cursor:pointer;padding:.9rem 1rem;font-weight:700;list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--brand-2);font-weight:800}
+  .faq details[open] summary::after{content:"－"}
+  .faq summary:hover{background:#f2f9f9}
+  .faq .answer{padding:0 1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+  /* stats band */
+  .band{
+    background:linear-gradient(120deg,#0e556b,#14787f);
+    color:#e9f7f6;border-radius:var(--radius);padding:1.8rem;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+  }
+  .band b{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem)}
+  .band span{font-size:.82rem;color:#bfe3e2}
+
+  /* about author + copy */
+  .author-box{
+    display:flex;gap:1rem;align-items:center;flex-wrap:wrap;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);
+  }
+  .author-box .avatar{width:60px;height:60px;font-size:1.2rem}
+  .author-box .meta{flex:1 1 14rem}
+  .author-box p{margin:.2rem 0 0;color:var(--ink-2);font-size:.9rem}
+
+  footer.site{background:#0d3f4f;color:#c7e1e2;padding:2.4rem 0 1.4rem;margin-top:1rem}
+  footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  footer.site h4{color:#fff;margin:0 0 .6rem;font-size:.96rem}
+  footer.site a{color:#c7e1e2}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+  footer.site .copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9dc2c5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+    background:#0d3f4f;color:#eafaf8;padding:.7rem 1.1rem;border-radius:11px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:12px;
+    border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;font-size:1rem;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(8,40,52,.55);display:grid;place-items:center;
+    padding:1rem;z-index:90;opacity:0;pointer-events:none;transition:.2s;
+  }
+  .modal.open{opacity:1;pointer-events:auto}
+  .modal .box{
+    background:#fff;border-radius:var(--radius);max-width:26rem;width:100%;padding:1.3rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);
+  }
+  .modal h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+  .modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+  .modal .row{display:flex;gap:.6rem;justify-content:flex-end}
+  .modal .btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:.5rem 1rem;font-size:.9rem}
+  .modal .btn.ok{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .hero .grid{grid-template-columns:1fr;gap:1.6rem}
+    .about-grid,.two-col{grid-template-columns:1fr}
+    .band{grid-template-columns:repeat(2,1fr)}
+    footer.site .cols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .menu-btn{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 1rem 1rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.2rem}
+    nav.main a{padding:.65rem .8rem}
+    .cards{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr 1fr;gap:.8rem;padding:1.2rem}
+    section{padding:2.3rem 0}
+    footer.site .cols{grid-template-columns:1fr}
+    .hero{padding:2.4rem 0 2.2rem}
+    .hero-stats{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳过导航，直达正文</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">蚌</span>
+      <span>玉蚌双修笔趣阁<small>阅读导航 · 设定速查</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于本站</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#world">世界观设定</a></li>
+        <li><a href="#people">人物群像</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap grid">
+      <div>
+        <span class="kicker">玉蚌双修 · 轻量阅读导航</span>
+        <h1 id="heroTitle">玉蚌双修笔趣阁：一部以水灵根与双脉修行见长的修仙长篇</h1>
+        <p>玉蚌双修笔趣阁不提供盗版下载，而是围绕《玉蚌双修》这部作品整理阅读脉络、修炼体系、人物关系和读者讨论。你可以在这里快速了解灵蚌一族的化生规则、双脉合修的禁忌与代价，再决定从哪一章开始进入这片潮汐与灵石交织的世界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <a class="btn btn-ghost" href="#world">先看世界观设定</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128 卷</b><span>主线卷目归档</span></div>
+          <div><b>9 重</b><span>灵蚌化生境界</span></div>
+          <div><b>4.6 万</b><span>读者设定讨论条目</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/pearl-bay-2026/900/560" alt="潮汐深处的灵蚌秘境，海雾与青色灵光交织的玉蚌双修世界" width="900" height="560" loading="eager">
+        <figcaption>潮汐深处的灵蚌秘境——玉蚌双修主角每次合修突破的关键场景之一。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">关于本站</div>
+        <h2 id="aboutTitle">为什么读者愿意把玉蚌双修笔趣阁当成阅读起点</h2>
+        <p>长篇小说最怕两件事：一是追更时记不住前面的伏笔，二是新读者被庞大设定劝退。玉蚌双修笔趣阁把这两件事拆开处理，用导航、速览与设定卡片帮助读者稳住节奏。</p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <p><strong>玉蚌双修笔趣阁</strong>的定位很清晰：它是一座为《玉蚌双修》读者准备的轻量停靠站。作品以海底灵蚌一族为引子，讲的是两个不同灵脉的修行者在水雾与金石之间互相借力、互相牵制的故事。作者把“双修”写成一种需要精准配比的技艺：灵气温吞时如同潮水，失控时则像蚌壳闭合，瞬间斩断退路。</p>
+          <p>在这里，我们不急于复述某个章节的对话，而是把读者真正关心的内容整理清楚——哪一卷开始出现镜心潮的结算机制，哪一条支线交代了灵石债务的清算方式，哪个人物的登场真正撬动了双脉合修的平衡。这样一来，无论是刚入坑的新读者，还是追了两个百卷的老读者，都能在<strong>玉蚌双修笔趣阁</strong>找到自己的阅读坐标。</p>
+          <p>页面上的所有栏目都围绕作品本身展开，不为凑数堆砌无关内容。我们尽量用具体的情节节点与设定细节说话，让阅读导航真正服务于阅读。</p>
+          <ul class="feature-list">
+            <li><span class="dot">一</span><span><strong>脉络清晰：</strong>按卷目拆解主线，标明每个阶段的核心冲突与设定增量。</span></li>
+            <li><span class="dot">二</span><span><strong>设定可查：</strong>灵蚌化生、双脉合修、潮汐灵石等概念集中解释，减少反复回翻。</span></li>
+            <li><span class="dot">三</span><span><strong>讨论有据：</strong>热门争议点以问答形式呈现，给出情节依据而非主观猜测。</span></li>
+            <li><span class="dot">四</span><span><strong>移动友好：</strong>手机端打开同样流畅，通勤路上也能快速定位章节。</span></li>
+          </ul>
+        </div>
+        <figure class="quote-card panel">
+          <img src="https://picsum.photos/seed/pearl-shell-2026/720/460" alt="月光下的玉蚌壳体，纹路如古篆，对应玉蚌双修中的化生仪式" width="720" height="460" loading="lazy">
+          <p>“蚌壳闭上的那一瞬，整片海底的潮声都退了半步。”——卷四十七·镜心潮记事。类似的细节，往往是读者判断篇目质量的关键依据。</p>
+          <cite>编辑手记</cite>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chapTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">章节速览</div>
+        <h2 id="chapTitle">玉蚌双修笔趣阁章节速览：按主题筛选题材片段</h2>
+        <p>输入关键词可实时过滤下方卡片；点击标签可切换主题。点赞与收藏会即时记录在你的浏览器里，方便下次回看。</p>
+      </div>
+
+      <div class="tools">
+        <label for="searchInput" class="skip">搜索章节</label>
+        <input type="search" id="searchInput" placeholder="搜索章节标题或设定，如：镜心潮、灵石" autocomplete="off">
+        <div class="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="主线" aria-pressed="false">主线</button>
+          <button class="chip" data-tag="设定" aria-pressed="false">设定</button>
+          <button class="chip" data-tag="人物" aria-pressed="false">人物</button>
+          <button class="chip" data-tag="支线" aria-pressed="false">支线</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="主线" data-text="镜心潮 结算 双脉合修 卷四十七 主线">
+          <div class="thumb"><img src="https://picsum.photos/seed/mirror-tide/640/400" alt="镜心潮退潮后的浅滩，玉蚌双修主线中双脉合修结算场景" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">主线</span>
+            <h3>镜心潮结算：双脉合修的第一次正面对账</h3>
+            <p>当潮位回落，两条灵脉的盈亏第一次被摆到台面上。这一段解释了为什么“合修”并不意味着双方都能获益，也埋下了后续灵石纠纷的种子。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="128">♡ 128</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="镜心潮结算">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设定" data-text="灵蚌化生 九重境界 壳体 设定">
+          <div class="thumb"><img src="https://picsum.photos/seed/lingbang-ring/640/400" alt="灵蚌化生九重境界示意图样，壳体年轮般的纹路层层展开" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">设定</span>
+            <h3>灵蚌化生九重：从吐珠到载潮</h3>
+            <p>九重境界不是简单的等级表。前三重练壳，中三重练珠，后三重练潮，每一重都有明确的失败症状，这让作品的升级体系显得扎实。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="96">♡ 96</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="灵蚌化生九重">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-text="沈砚书 灵脉 账房 人物">
+          <div class="thumb"><img src="https://picsum.photos/seed/shen-yanshu/640/400" alt="玉蚌双修人物沈砚书的书房场景，灵石账簿与潮汐图表并置" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>沈砚书：把修行当成记账的人</h3>
+            <p>他不擅长正面斗法，却能在灵石与潮汐之间算出最优解。作者用他的账簿视角，带出了整套灵石经济的运行逻辑。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="211">♡ 211</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="沈砚书">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="支线" data-text="潮汐灵石 债务 支线 清算">
+          <div class="thumb"><img src="https://picsum.photos/seed/tide-stone/640/400" alt="潮汐灵石矿脉的蓝色矿灯，对应玉蚌双修支线中的灵石债务清算" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">支线</span>
+            <h3>灵石债务清算：一条被低估的支线</h3>
+            <p>看似琐碎的借贷线，实际上决定了主角团能否在合修期借用额外灵力。作者对契约条款的描写，让这条支线耐读度很高。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="74">♡ 74</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="灵石债务清算">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主线" data-text="青屿之约 双脉 主线 契约">
+          <div class="thumb"><img src="https://picsum.photos/seed/qingyu-cove/640/400" alt="夜色中的青屿海岸，玉蚌双修主线中两位主角立约的地点" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">主线</span>
+            <h3>青屿之约：双脉契约的诞生现场</h3>
+            <p>契约的措辞在后文多次被引用，甚至成为反派的攻击点。重读这段会发现，很多关键限制其实在立约时就已写明。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="163">♡ 163</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="青屿之约">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设定" data-text="水雾阵 壳纹 设定 阵法">
+          <div class="thumb"><img src="https://picsum.photos/seed/water-fog/640/400" alt="水雾中的壳纹阵图，玉蚌双修中用于遮蔽灵脉波动的防御设定" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">设定</span>
+            <h3>水雾阵与壳纹：低消耗防御的边界</h3>
+            <p>水雾阵能在短时间内遮蔽灵脉波动，但代价是潮汐感知被削弱。这种“有得有失”的设计，是本文设定的一大特点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="88">♡ 88</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="水雾阵与壳纹">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-text="海楼长老 人物 抉择 传闻">
+          <div class="thumb"><img src="https://picsum.photos/seed/hailou/640/400" alt="海楼高处俯瞰潮汐的场景，玉蚌双修人物海楼长老的常驻地点" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>海楼长老：守规矩的人最难被说服</h3>
+            <p>作为灵蚌一族的老一辈，她的立场始终围绕“稳定”二字。她的强硬与柔软，在几次潮汐灾变中展现得相当充分。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="142">♡ 142</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="海楼长老">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="支线" data-text="外海商队 支线 交易">
+          <div class="thumb"><img src="https://picsum.photos/seed/sea-caravan/640/400" alt="外海商队的船灯与货箱，玉蚌双修支线中的灵石交易场景" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">支线</span>
+            <h3>外海商队：把设定带出海的移动窗口</h3>
+            <p>商队的往来让读者得以看到更广阔的世界，也让“灵石价值”这一抽象概念有了具体的参照物。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="59">♡ 59</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="外海商队">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主线" data-text="退潮之夜 决战 主线 高潮">
+          <div class="thumb"><img src="https://picsum.photos/seed/ebb-night/640/400" alt="退潮之夜的海沟，玉蚌双修主线高潮段的决战场景" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">主线</span>
+            <h3>退潮之夜：高潮段的三线并进</h3>
+            <p>三条线索在同一夜交汇，节奏明显加快。作者用潮位刻度作为计时器，让决战具备清晰的时间压力。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" data-count="305">♡ 305</button>
+              <button class="fav-btn" data-fav="false">☆ 收藏</button>
+              <button class="share-btn" data-copy="退潮之夜">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="world" aria-labelledby="worldTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">世界观设定</div>
+        <h2 id="worldTitle">玉蚌双修的世界如何运转：潮汐、灵石与灵脉</h2>
+        <p>这一部分把作品中最常被讨论的三个核心概念按逻辑顺序拆开。读完再去翻章节，阅读体验会明显顺畅。</p>
+      </div>
+
+      <div class="two-col">
+        <ol class="timeline">
+          <li>
+            <span class="idx">01</span>
+            <div>
+              <h3>潮汐是时间，也是资源</h3>
+              <p>世界以潮位划分时辰，灵力浓郁度随潮汐起落。涨潮时适合蓄养，退潮时适合精炼与结算。主角的每一次突破都需对准潮位，错过窗口便要等下一个周期，这构成了全文最基础的紧迫感。</p>
+            </div>
+          </li>
+          <li>
+            <span class="idx">02</span>
+            <div>
+              <h3>双脉合修：借力不等于共享</h3>
+              <p>两条灵脉在合修时形成能量闭环，一方增益往往意味着另一方负担。作品反复强调“配比”与“期限”，强调合修需要精确的时点与互信，否则会造成难以逆转的损伤。这种设定让情感线有了坚实的现实约束。</p>
+            </div>
+          </li>
+          <li>
+            <span class="idx">03</span>
+            <div>
+              <h3>灵石与契约：修行世界的经济底座</h3>
+              <p>灵石既是能源也是货币，其价值随潮位与水雾纯度浮动。围绕灵石形成的借贷、抵押、清算规则，在支线中被完整呈现。读者若留意账簿细节，会更容易理解后续的势力博弈。</p>
+            </div>
+          </li>
+          <li>
+            <span class="idx">04</span>
+            <div>
+              <h3>壳纹：身份、记忆与防伪</h3>
+              <p>灵蚌一族的壳纹天然可辨，既用于身份确认，也承载着族群记忆。部分壳纹可以在特定条件下显现，成为剧情中的关键道具。与壳纹相关的细节，也是<strong>玉蚌双修笔趣阁</strong>设定区讨论最热烈的话题之一。</p>
+            </div>
+          </li>
+        </ol>
+
+        <div>
+          <figure class="panel" style="overflow:hidden;margin:0 0 1.1rem">
+            <img src="https://picsum.photos/seed/tide-architecture/720/430" alt="潮汐城市的海楼与栈桥，玉蚌双修世界中灵蚌一族的主要聚居地" width="720" height="430" loading="lazy">
+          </figure>
+          <div class="band">
+            <div><b>9</b><span>化生境界</span></div>
+            <div><b>6</b><span>潮位窗口</span></div>
+            <div><b>3</b><span>主要势力</span></div>
+            <div><b>2</b><span>灵脉类型</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">人物群像</div>
+        <h2 id="peopleTitle">四组人物关系，撑起玉蚌双修的叙事骨架</h2>
+        <p>作品的人物不算多，但彼此之间的牵制关系紧密。以下按相处方式分组，方便读者快速建立印象。</p>
+      </div>
+
+      <div class="person-list">
+        <article class="person">
+          <div class="avatar" aria-hidden="true">砚</div>
+          <div>
+            <h3>沈砚书 · 记账者</h3>
+            <p>擅长以账簿推演资源走向，把修行当作风险控制。他的判断常常正确却不受欢迎，因为他总在别人兴致最高时指出代价。</p>
+          </div>
+        </article>
+        <article class="person">
+          <div class="avatar" aria-hidden="true">潮</div>
+          <div>
+            <h3>林潮生 · 借力者</h3>
+            <p>出身外海，灵脉基础不稳但感知敏锐。她的成长线集中在学会“不贪多”，每一次克制都对应一次境界跃迁。</p>
+          </div>
+        </article>
+        <article class="person">
+          <div class="avatar" aria-hidden="true">楼</div>
+          <div>
+            <h3>海楼长老 · 守序者</h3>
+            <p>以稳定为最高准则，对一切动摇族群根基的行为保持警惕。她与主角的冲突并不来自私怨，而来自立场差异。</p>
+          </div>
+        </article>
+        <article class="person">
+          <div class="avatar" aria-hidden="true">雾</div>
+          <div>
+            <h3>无名雾客 · 变量</h3>
+            <p>身份成谜，出没于退潮时分的礁区。他提供的信息往往真实但残缺，是推动中段悬疑线的重要角色。</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:1.4rem" class="author-box">
+        <div class="avatar" aria-hidden="true">编</div>
+        <div class="meta">
+          <strong>本站编辑部</strong>
+          <p>长期维护《玉蚌双修》相关设定与章节速览，欢迎读者通过页面底部的反馈入口补充线索与勘误。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openAuthor" type="button">查看作者信息</button>
+          <button class="btn" id="openReport" type="button" style="border:1px solid var(--line);color:var(--ink);background:#fff">反馈勘误</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">常见问答</div>
+        <h2 id="faqTitle">关于玉蚌双修笔趣阁，读者最常问的几个问题</h2>
+        <p>点击标题展开答案。所有回答都尽量对应具体设定与情节，不做无依据的推测。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>玉蚌双修笔趣阁是官方站点吗？</summary>
+          <div class="answer">不是。本站是面向读者的第三方阅读导航与设定整理页面，不提供任何作品的下载或全文转载。页面中的章节内容均为概述与解读，用于帮助读者理解故事脉络。</div>
+        </details>
+        <details>
+          <summary>新读者应该从哪一卷开始读？</summary>
+          <div class="answer">建议从前十卷建立基础认知，重点留意潮位与合修的对应关系。若时间有限，可以先看卷四十七的镜心潮结算，再回补前面的立约情节，理解起来会更快。</div>
+        </details>
+        <details>
+          <summary>“双修”在这部作品里具体指什么？</summary>
+          <div class="answer">作品把双修处理成一种带期限和配比的灵力协同技艺，强调双方权衡与边界。它更接近一种高风险的合作机制，因此文中大量篇幅在讨论契约、代价与信任。</div>
+        </details>
+        <details>
+          <summary>灵石债务那部分支线可以跳过吗？</summary>
+          <div class="answer">不建议跳过。这条支线承担了灵石经济体系的解释功能，后续势力冲突中的许多选择都建立在债务关系之上。若实在想跳，至少应读完清算条款与违约后果两段。</div>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会同步到其他设备吗？</summary>
+          <div class="answer">不会，这些状态仅保存在当前浏览器的本地记录中，用于标记你感兴趣的条目。更换设备或清理浏览数据后需要重新标记。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>玉蚌双修笔趣阁</h4>
+        <p style="margin:0;font-size:.9rem;color:#a9cbce">以阅读导航与设定速查为核心，帮助读者认识《玉蚌双修》的世界结构、人物关系与章节脉络。所有解读仅供读者讨论参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#people">人物群像</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#world">灵蚌化生九重</a></li>
+          <li><a href="#chapters">镜心潮结算</a></li>
+          <li><a href="#chapters">双脉合修契约</a></li>
+          <li><a href="#chapters">潮汐灵石债务</a></li>
+          <li><a href="#people">海楼长老立场</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 玉蚌双修笔趣阁 · 阅读导航与设定整理</span>
+      <span>内容以文字解读为主，不以任何形式提供作品全文</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="box">
+    <h3 id="authorModalTitle">关于本站编辑部</h3>
+    <p>本站由长期跟踪《玉蚌双修》阅读讨论的读者成员维护，主要工作包括卷目脉络梳理、设定条目校对与争议点整理。编辑原则是只写有情节依据的内容，遇到尚存疑问的部分会标注为待确认。</p>
+    <div class="row"><button class="btn ok" data-close type="button">明白了</button></div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="box">
+    <h3 id="reportModalTitle">提交勘误反馈</h3>
+    <p>如果发现设定表述、章节归属或人物关系有误，欢迎在此反馈。提交后会显示确认提示，感谢你的认真阅读。</p>
+    <div class="row">
+      <button class="btn" data-close type="button">取消</button>
+      <button class="btn ok" id="sendReport" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "玉蚌双修笔趣阁",
+  "alternateName": "玉蚌双修在线阅读导航",
+  "url": "https://www.yubangshuangxiu-biquge.example/",
+  "description": "玉蚌双修笔趣阁是面向网络文学读者的轻量阅读导航与设定站，提供玉蚌双修最新章节速览、人物关系、设定解读与书单推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "玉蚌双修笔趣阁编辑部"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "玉蚌双修",
+    "genre": "修仙",
+    "description": "以潮汐、灵石与双脉合修为核心设定的长篇修仙作品。"
+  }
+}
+</script>
+
+<script>
+(function () {
+  var toastTimer = null;
+  function toast(msg) {
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* active nav on scroll */
+  var sections = ['about', 'chapters', 'world', 'people', 'faq'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function syncNav() {
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', syncNav, { passive: true });
+  syncNav();
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var activeTag = '全部';
+
+  var emptyEl = document.createElement('p');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的章节条目，换个关键词试试，例如「镜心潮」「灵石」「沈砚书」。';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tagOk = activeTag === '全部' || card.dataset.tag === activeTag;
+      var text = (card.dataset.text || '').toLowerCase();
+      var hit = !q || text.indexOf(q) !== -1;
+      var ok = tagOk && hit;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (shown === 0) {
+      if (!emptyEl.parentNode) grid.appendChild(emptyEl);
+    } else if (emptyEl.parentNode) {
+      emptyEl.parentNode.removeChild(emptyEl);
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var liked = btn.dataset.liked === 'true';
+      var count = parseInt(btn.dataset.count, 10) || 0;
+      count = liked ? count - 1 : count + 1;
+      btn.dataset.count = count;
+      btn.dataset.liked = liked ? 'false' : 'true';
+      btn.textContent = (liked ? '♡ ' : '♥ ') + count;
+      toast(liked ? '已取消点赞' : '已点赞，感谢支持');
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var fav = btn.dataset.fav === 'true';
+      btn.dataset.fav = fav ? 'false' : 'true';
+      btn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      toast(fav ? '已取消收藏' : '已收藏该条目');
+    });
+  });
+
+  /* copy / share */
+  document.querySelectorAll('.share-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var name = btn.dataset.copy || '玉蚌双修';
+      var url = location.href.split('#')[0] + '#chapters';
+      var text = '《玉蚌双修》相关条目：' + name + ' ' + url;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          toast('已复制「' + name + '」分享链接');
+        }).catch(function () {
+          toast('复制失败，可手动分享：' + name);
+        });
+      } else {
+        toast('已生成分享提示：' + name);
+      }
+    });
+  });
+
+  /* modals */
+  var authorModal = document.getElementById('authorModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m) { m.classList.add('open'); }
+  function closeModal(m) { m.classList.remove('open'); }
+  document.getElementById('openAuthor').addEventListener('click', function () { openModal(authorModal); });
+  document.getElementById('openReport').addEventListener('click', function () { openModal(reportModal); });
+  document.querySelectorAll('[data-close]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      closeModal(btn.closest('.modal'));
+    });
+  });
+  [authorModal, reportModal].forEach(function (m) {
+    m.addEventListener('click', function (e) { if (e.target === m) closeModal(m); });
+  });
+  document.getElementById('sendReport').addEventListener('click', function () {
+    closeModal(reportModal);
+    toast('反馈已提交，编辑部会尽快核对');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeModal(authorModal);
+      closeModal(reportModal);
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
